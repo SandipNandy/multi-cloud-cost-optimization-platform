@@ -1,6 +1,7 @@
 # Product Requirements Document (PRD)
 # Multi-Cloud Cost Anomaly Detection Platform
 
+
 **Document ID:** PRD-CLOUD-COST-001  
 **Version:** 2.0  
 **Status:** Approved  
